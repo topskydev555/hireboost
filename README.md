@@ -9,13 +9,13 @@ HireBoost is a desktop application that provides real-time transcription, AI-pow
 ## 🎯 Key Features
 
 ### 🎤 Real-Time Transcription
-- Live speech-to-text streaming powered by Deepgram
+- Live speech-to-text streaming
 - Captures both microphone and system audio
 - Automatic transcript segment saving
 - Clean, readable transcript display with interviewer/host differentiation
 
 ### 🤖 AI-Powered Answer Suggestions
-- Instant AI answer generation using OpenAI GPT-4o
+- Instant AI answer generation
 - Two-stage output: quick hints (~2s) followed by full structured answers (~5s)
 - Profile-based personalization using your resume, skills, and experience
 - Natural, conversational answer structure

@@ -78,7 +78,7 @@ HireBoost is a desktop application that provides real-time transcription, AI-pow
 
 ## 🚦 Getting Started
 
-1. Download the Windows installer from the assets below
+1. Download the installer for your platform (Windows or macOS) from the release assets below
 2. Install and launch HireBoost
 3. Sign up with email or OAuth (GitHub/Google)
 4. Verify your email to receive 10 free credits
@@ -89,7 +89,7 @@ HireBoost is a desktop application that provides real-time transcription, AI-pow
 
 - This is the initial public release (v1.00)
 - All core features are fully implemented and tested
-- Windows installer included in this release
+- Windows and macOS installers included in this release
 - For issues or questions, please create an issue in the repository
 
 ## 🙏 Thank You
